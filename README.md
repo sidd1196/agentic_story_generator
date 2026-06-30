@@ -1,5 +1,7 @@
 # Bedtime Story Generator - Hippocratic AI Take-Home
 
+**Live demo:** https://agenticstorygenerator-fc3arjhhcuysu4mkstwaat.streamlit.app/
+
 A CLI and Streamlit web app that turn any simple request into a bedtime story
 for kids ages 5-10. The model is fixed and deliberately weak (`gpt-3.5-turbo` on
 the legacy SDK, which the assignment doesn't allow changing), so the quality

@@ -1,0 +1,5 @@
+# Legacy OpenAI SDK is REQUIRED: this project uses openai.ChatCompletion.create
+# and resp.choices[0].message["content"], which only exist in the <1.0 line.
+openai<1.0
+python-dotenv>=1.0
+streamlit>=1.30
